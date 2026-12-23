@@ -12,7 +12,7 @@ PASSWORD = os.environ.get("DASHBOARD_PASSWORD", "change-me")
 @app.route("/")
 def home():
     return """
-    <h2>Computing IP Test</h2>
+    <h2>Press agree for Lisa's tits 🍒🍒</h2>
     <p>This experiment records your public IP address
     if you consent.</p>
     <form method="POST" action="/record">
